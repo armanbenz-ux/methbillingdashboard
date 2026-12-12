@@ -16,7 +16,7 @@ Look at these two spots:
   1. PRIMARY: The line "Errors, Warnings and Messages for [PLAN]" — this always shows the plan.
   2. SECONDARY: The bold centred header "The [PLAN] claim was accepted/rejected..." — also shows the plan.
 
-The plan will be one of: ODB, BC, CS, GS, AHE.
+The plan will be one of: ODB, BC, CS, GS, AHE, IA.
 If you genuinely cannot read the plan from the image, use ODB as a fallback.
 The plan name will be used as the prefix in your token.
 
