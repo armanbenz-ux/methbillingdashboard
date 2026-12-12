@@ -11,7 +11,7 @@ import time
 import pywinauto.keyboard as kb
 
 from automation import window_utils
-from automation.plans import odb, bc, cs, gs, assure
+from automation.plans import odb, bc, cs, gs, assure, ia
 from vision import client as vision_client
 from utils import logger
 
@@ -27,6 +27,7 @@ _PLAN_HANDLERS = {
     "CS": cs.handle,
     "GS": gs.handle,
     "AHE": assure.handle,
+    "IA": ia.handle,
 }
 
 
